@@ -59,3 +59,7 @@
 ---
 
 Thanks for visiting! ✨
+
+Always excited about **building from 0 to 1**. Open to collaboration and exchange ideas!
+
+[![Mail Me](https://img.shields.io/badge/📧_say_hello-liuyuhanzoe@163.com-blue?style=flat&logo=gmail)](mailto:liuyuhanzoe@163.com)
