@@ -21,7 +21,7 @@
 | Project | Description |
 |---------|-------------|
 | [**AdDiagnosisAgent**](https://github.com/Jasmine-Liu-min/AdDiagnosisAgent) | Ad revenue diagnosis agent with ReAct framework, root cause identification in seconds |
-| [**BeatTrack**](https://github.com/Jasmine-Liu-min/BeatTrack-skill) | Event tracking generator with Multi-Agent architecture, 50% efficiency boost |
+| [**BeatTrack**](https://github.com/Jasmine-Liu-min/BeatTrack) | Event tracking generator with Multi-Agent architecture, 50% efficiency boost |
 | [**complaint-insight**](https://github.com/Jasmine-Liu-min/complaint-insight) | Customer complaint insight platform with jieba-based auto-classification |
 | [**TechDailyPush**](https://github.com/Jasmine-Liu-min/TechDailyPush) | Automated tech news push via GitHub Actions, 7 sources aggregated daily |
 | [**MusicStreamingAnomalyDetection**](https://github.com/Jasmine-Liu-min/MusicStreamingAnomalyDetection) | Anomaly user detection with Isolation Forest, 85%+ accuracy |
